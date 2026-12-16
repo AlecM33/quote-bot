@@ -24,8 +24,8 @@
   "homepage": "https://github.com/AlecM33/quote-bot#readme",
   "dependencies": {
     "@discordjs/builders": "^1.0.0",
-    "@discordjs/rest": "^1.0.0",
-    "canvas": "^2.11.2",
+    "@discordjs/rest": "^2.6.3",
+    "canvas": "^3.2.5",
     "d3": "^7.8.3",
     "d3-cloud": "^1.2.5",
     "discord-api-types": "^0.36.2",
@@ -33,7 +33,7 @@
     "jsdom": "^21.1.1",
     "pg": "^8.5.1",
     "randomcolor": "^0.6.2",
-    "sharp": "^0.33.2"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@babel/core": "^7.16.7",
@@ -42,9 +42,9 @@
     "@babel/preset-env": "^7.16.5",
     "babel-eslint": "^10.1.0",
     "babel-loader": "^8.2.3",
-    "eslint": "^8.20.0",
-    "eslint-config-standard": "^17.0.0",
+    "eslint": "^10.17.0",
+    "eslint-config-standard": "^15.0.1",
     "eslint-plugin-node": "^11.1.0",
-    "jasmine": "^4.2.1"
+    "jasmine": "^7.1.0"
   }
 }
