@@ -5,7 +5,7 @@ CREATE COLLATION ci (
     provider = 'icu',
     locale = 'und@colStrength=secondary',
     deterministic = false
-    );
+);
 
 CREATE TABLE quotes
 (
