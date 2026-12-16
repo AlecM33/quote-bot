@@ -4,6 +4,7 @@ const path = require('path');
 
 const pool = new Pool({
     connectionString: process.env.DATABASE_URL?.trim(),
+    idleTimeoutMillis: 5 * 60 * 1000,
     ssl: process.env.NODE_ENV.trim() !== 'development'
         ? {
             rejectUnauthorized: true,
